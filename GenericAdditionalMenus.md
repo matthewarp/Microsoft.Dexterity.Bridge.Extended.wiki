@@ -1,4 +1,4 @@
-We have the ability to either use the already loaded dictionary to add a GenericAdditionalMenu Item  
+We have the ability to either use an already loaded `DictionaryRoot` object to add a GenericAdditionalMenu Item  
 `DictionaryRoot gp = new DictionaryRoot(0, false);`  
 `Guid eventTag1 = gp.Forms["RM_Customer_Maintenance"].GenericAdditionalMenu("Test 123", null);`  
 Or we can simply register via the productId and the name of the form.  
